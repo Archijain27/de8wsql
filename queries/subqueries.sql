@@ -58,8 +58,8 @@ SELECT
 FROM customers c
 JOIN orders o
     ON c.customer_id = o.customer_id
-WHERE o.order_date >= DATE '2023-01-01'
-  AND o.order_date < DATE '2024-01-01'
+WHERE o.order_date >= DATE '1996-01-01'
+  AND o.order_date < DATE '1997-01-01'
 
 EXCEPT
 
@@ -69,7 +69,7 @@ SELECT
 FROM customers c
 JOIN orders o
     ON c.customer_id = o.customer_id
-WHERE o.order_date >= DATE '2024-01-01'
-  AND o.order_date < DATE '2025-01-01'
+WHERE o.order_date >= DATE '1997-01-01'
+  AND o.order_date < DATE '1998-01-01'
 
 ORDER BY customer_id;
